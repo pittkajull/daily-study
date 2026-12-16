@@ -244,6 +244,7 @@
   "https://pytorch.org/blog/optimizing-jagged-flash-attention-with-tlx-the-road-toward-sota-fa4-on-blackwell/",
   "https://pytorch.org/blog/optimizing-muse-spark-open-on-tpu-v7-with-sglang-torchtpu/",
   "https://pytorch.org/blog/optimizing-streaming-speech-recognition-on-arm-edge-devices-with-executorch/",
+  "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/",
   "https://pytorch.org/blog/pytorch-2-13-release-blog/",
   "https://pytorch.org/blog/pytorch-2-14-release-blog/",
   "https://pytorch.org/blog/pytorch-2-15-release-blog/",
