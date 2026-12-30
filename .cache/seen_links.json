@@ -232,6 +232,7 @@
   "https://pytorch.org/blog/extending-inductor-for-the-ibm-spyre-accelerator/",
   "https://pytorch.org/blog/fast-by-default-compile-time-heuristics-for-helion-kernels/",
   "https://pytorch.org/blog/fast-ondevice-agentic-ai-with-executorch/",
+  "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/",
   "https://pytorch.org/blog/fbtriton-infra-upstream-ingestion-hierarchical-validation-ideals-vs-realities/",
   "https://pytorch.org/blog/final-call-for-proposals-pytorch-day-china-2026/",
   "https://pytorch.org/blog/fp8-training-on-amd-gpus-with-torchtitan-and-torchao-upstreaming-performance-improvements/",
